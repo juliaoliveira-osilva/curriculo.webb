@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fff0f5; /* rosa bem clarinho */
+    margin: 0;
+}
+
+/* CAIXA PRINCIPAL */
+.container {
+    width: 900px;
+    margin: 30px auto;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* TOPO */
+header {
+    background: linear-gradient(90deg, #f8c8dc, #f3a6c0);
+    color: #4a2c2a;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+/* CONTEÚDO EM COLUNAS */
+.content {
+    display: flex;
+}
+
+/* LADO ESQUERDO */
+.left {
+    width: 35%;
+    background: #fde4ec;
+    padding: 20px;
+}
+
+/* LADO DIREITO */
+.right {
+    width: 65%;
+    padding: 20px;
+}
+
+/* SEÇÕES */
+section {
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 14px;
+    color: #c94f7c;
+    border-bottom: 2px solid #f3a6c0;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+ul {
+    padding-left: 18px;
+}
+
+li {
+    margin-bottom: 5px;
+}
